@@ -6,6 +6,8 @@ They can then be downloaded from the command line using:
 
 ***
 
-* 5146511 
-  * Rort1 - simply moves around (on course NE, SE, SW, NE) and fires like sample bot Seek&Destroy
-  * Rort2 - Rort1 but sometimes hits moving targets
+* [5146511](https://gist.github.com/ronald/5146511)
+  * Rort1: simply moves around (on course NE, SE, SW, NE) and fires like sample bot Seek&Destroy
+  * Rort2: Rort1 but sometimes hits moving targets
+  * Rort3: Rort2 but moves different (tries to avoid reflex angle)
+  * All Rorts: Rort1 ignores other Rort1s, Rort2 ignores other Rort2s - unless you press "f" for friendly fire
