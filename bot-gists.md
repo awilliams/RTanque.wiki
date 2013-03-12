@@ -6,4 +6,6 @@ They can then be downloaded from the command line using:
 
 ***
 
-* _gist_id_ _Short description of your bot_
+* 5146511 
+  * Rort1 - simply moves around (on course NE, SE, SW, NE) and fires like sample bot Seek&Destroy
+  * Rort2 - Rort1 but sometimes hits moving targets
