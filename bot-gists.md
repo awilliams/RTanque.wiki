@@ -11,3 +11,7 @@ They can then be downloaded from the command line using:
   * Rort2: Rort1 but sometimes hits moving targets
   * Rort3: Rort2 but moves different (tries to avoid reflex angle)
   * All Rorts: Rort1 ignores other Rort1s, Rort2 ignores other Rort2s - unless you press "f" for friendly fire
+
+
+* [5909793](https://gist.github.com/SteveRidout/5909793)
+  * Marksman: Keeps moving in the same pattern regardless of other tanks. Uses some trigonometry to transform the position of the nearest known opponent from polar to cartesian coordinates. Calculates opponent velocity using the change in position between ticks, and uses this to estimates the best shooting angle. Always use maximum canon power, which from trial and error seems to travel at 5 units per tick.
