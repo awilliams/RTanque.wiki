@@ -17,4 +17,4 @@ They can then be downloaded from the command line using:
   * Marksman: Keeps moving in the same pattern regardless of other tanks. Uses some trigonometry to transform the position of the nearest known opponent from polar to cartesian coordinates. Calculates opponent velocity using the change in position between ticks, and uses this to estimates the best shooting angle. Always use maximum canon power, which from trial and error seems to travel at 5 units per tick.
 
 * [0af8939f9db376a089dd] (https://gist.github.com/antico5/0af8939f9db376a089dd)
-  Armando: This bot does some approximation on enemy position and tries to evade moving to random positions. Accurracy is its best feature.
+  * Armando: This bot does some approximation on enemy position and tries to evade moving to random positions. Accurracy is its best feature.
