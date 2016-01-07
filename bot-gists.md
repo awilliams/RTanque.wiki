@@ -19,5 +19,5 @@ They can then be downloaded from the command line using:
 * [0af8939f9db376a089dd] (https://gist.github.com/antico5/0af8939f9db376a089dd)
   * Armando: This bot does some approximation on enemy position and tries to evade moving to random positions. Accuracy is its best feature.
 
-* [59de8df408bf5b9e27c3] (https://gist.github.com/Adamantish/59de8df408bf5b9e27c3)
+* [59de8df408bf5b9e27c3] (https://gist.github.com/Adamantish/59de8df408bf5b9e27c3) by Adam Misrahi
   * Swerve: Does some trig and path extrapolation for targetting. Attempts a mostly non-random strategy for movement: Staying close to walls to avoid attention in a big fight plus a simple approach to recognising when to mislead and when to swerve. Does well in big battle. Mostly beats Marksman in a head to head. Yet to crack Armando.
